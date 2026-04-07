@@ -1,2 +1,3 @@
-# solicitud-de-empleo
-Una aplicación para crear solicitudes de empleos.
+# SnapMake
+
+Una aplicación para crear tu solicitud de empleo
